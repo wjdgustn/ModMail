@@ -12,6 +12,7 @@ const Ticket = require('../schemas/ticket');
 
 module.exports = {
     info: {
+        defaultMemberPermissions: '8',
         name: 'createticket',
         ...getCommandDescription('CREATETICKET_DESCRIPTION'),
         options: [
